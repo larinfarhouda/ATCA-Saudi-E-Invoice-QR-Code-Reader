@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Invoice QR Scanner",
+  "description": "Scan invoices and QR codes to extract data and save to database using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
